@@ -67,16 +67,15 @@ with tab1:
         "Parameter": input_df.columns,
         "Importance": model.feature_importances_
     }).sort_values(by="Importance", ascending=True)
-
-    fig = px.bar(
+fig = px.bar(
         imp_df,
         x="Importance",
         y="Parameter",
         orientation="h",
-	height=380,
+        height=380,
         title="Explainable AI: Which Sensor Parameter Drives Failure Risk Most?"
     )
-	fig.update_yaxes(dtick=1)
+    fig.update_yaxes(dtick=1)
     st.plotly_chart(fig, use_container_width=True)
 
 with tab2:
