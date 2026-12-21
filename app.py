@@ -73,9 +73,10 @@ with tab1:
         x="Importance",
         y="Parameter",
         orientation="h",
-	height=260,
+	height=380,
         title="Explainable AI: Which Sensor Parameter Drives Failure Risk Most?"
     )
+	fig.update_yaxes(dtick=1)
     st.plotly_chart(fig, use_container_width=True)
 
 with tab2:
