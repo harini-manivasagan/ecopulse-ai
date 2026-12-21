@@ -67,7 +67,8 @@ with tab1:
         "Parameter": input_df.columns,
         "Importance": model.feature_importances_
     }).sort_values(by="Importance", ascending=True)
-fig = px.bar(
+
+    fig = px.bar(
         imp_df,
         x="Importance",
         y="Parameter",
